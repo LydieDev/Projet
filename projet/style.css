@@ -1,0 +1,101 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: roboto;
+}
+.marge {
+    padding: 32px;
+}
+.marge-s{
+    margin-bottom: 6px;
+}
+.nav{
+    background: #000;
+    color: #fff;
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.nav ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 60%;
+}
+ul a{
+    text-decoration: none;
+    color: #fff;
+}
+a.btn{
+    text-decoration: none;
+    color: #fff;
+}
+.btn{
+    background-color: darkturquoise;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-top: 8px;
+    display: block;
+    width: max-content;
+    border: none;
+    color: #fff;
+}
+.sec{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.card{
+    padding: 20px;
+    margin: 20px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+.m-s{
+    margin-left: 16px;
+}
+form{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+}
+form label{
+    color: darkturquoise;
+    background-color: transparent;
+}
+form input, form textarea{
+    border: 1px solid white;
+    color: white;
+    padding: 6px;
+    background-color: transparent;
+}
+.sec-b{
+    background-color: #000;
+}
+.white{
+    color: white;
+}
+.t-q{
+    color: darkturquoise;
+}
+.btn-s{
+    align-self: center;
+}
+.w-60{
+    width: 60%;
+}
+.w-50{
+    width: 50%;
+}

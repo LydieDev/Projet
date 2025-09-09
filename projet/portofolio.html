@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>Portofolio</title>
+</head>
+
+<body>
+    <header>
+        <nav class="nav marge">
+            <h2>Lydie Badesire</h2>
+            <ul>
+                <li><a href="#intro">Intro</a></li>
+                <li><a href="#apropos">A propos</a></li>
+                <li><a href="#projet">Projets</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="intro" class="marge">
+        <div class="sec">
+            <div class="w-60">
+                <p> Je suis Lydie, developpeur web et mobile en Flutter.</p>
+                <a href="#projet" class="btn btn-s">Voir mes projets</a>
+            </div>
+            <img src="" alt="photo de lydie">
+        </div>
+    </section>
+    <section id="apropos" class="marge">
+        <h2>A propos</h2>
+        <div class="sec">
+            <div class="w-60">
+                <p>Je suis une jeune apprenante très intéressée par l’informatique particulièrement le
+                    développement logiciel et la programmation en python. Je suis actuellement à la recherche
+                    d’un stage dans le domaine de l’informatique afin de développer mes compétences en
+                    programmation et acquérir de l’expérience.</p>
+                <a class="btn" href="file:///L:/OIF/cv%20Lydie.pdf" download="cv de lydie.pdf">Telecharger mon CV</a>
+            </div>
+            <img src="" alt="photo lydie">
+        </div>
+    </section>
+
+    <section id="projet" class="marge">
+        <h2>Mes projets</h2>
+        <div class="sec">
+            <div class="card">
+                <p>mini jeu interactif qui utilise des evenements DOM</p>
+                <p>#html, #css, #js</p>
+                <a class="btn" href="#">Voir</a>
+            </div>
+            <div class="card">
+                <p>mini jeu interactif qui utilise des evenements DOM</p>
+                <p>#html, #css, #js</p>
+                <a class="btn" href="#">Voir</a>
+            </div>
+            <div class="card">
+                <p>mini jeu interactif qui utilise des evenements DOM</p>
+                <p>#html, #css, #js</p>
+                <a class="btn" href="#">Voir</a>
+            </div>
+        </div>
+    </section>
+    <section id="skills" class="marge">
+        <h2>Mes compétences</h2>
+        <div class="sec">
+            <ol class="w-50 m-s">
+                <li>Programmation</li>
+                <li>Bureautique</li>
+                <li>Machine Learning</li>
+            </ol>
+
+            <ol class="w-50">
+                <li>Esprit d'equipe</li>
+                <li>Capacité d'apprentissage</li>
+                <li>Rigueur</li>
+            </ol>
+        </div>
+    </section>
+    <section id="contact" class="marge sec-b">
+        <h2 class="white">Contact</h2>
+        <div class="sec">
+            <form id="contactForm" action="" method="post" class="">
+                <div class="form">
+                    <label class="marge-s" for="mail">Entrez votre adresse mail</label>
+                    <input class="marge-s" type="email" name="mail" id="mail" placeholder="exemple@mail.com" required>
+
+                    <label class="marge-s" for="message">Saisissez votre message</label>
+                    <textarea class="marge-s" name="message" id="message" cols="50" rows="10"
+                        placeholder="Votre message..." required></textarea>
+
+                    <div id="formError" style="color:red; margin-top:10px;"></div>
+                    <input class="btn btn-s" type="submit" value="Envoyer">
+                </div>
+            </form>
+
+
+        </div>
+    </section>
+</body>
+<script>
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        let email = document.getElementById("mail").value.trim();
+        let message = document.getElementById("message").value.trim();
+        let errorDiv = document.getElementById("formError");
+        let errorMsg = "";
+        let emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!emailRegex.test(email)) {
+            errorMsg += "Veuillez entrer une adresse email valide.<br>";
+        }
+
+        if (message.length < 5) {
+            errorMsg += "Votre message doit contenir au moins 5 caractères.<br>";
+        }
+
+        if (errorMsg) {
+            errorDiv.innerHTML = errorMsg;
+        } else {
+            errorDiv.innerHTML = "";
+            alert("Formulaire envoyé avec succès !");
+            this.submit();
+        }
+    });
+</script>
+
+</html>
